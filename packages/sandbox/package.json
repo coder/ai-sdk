@@ -54,7 +54,7 @@
     "prepublishOnly": "pnpm run build && pnpm run typecheck && pnpm test && publint && pnpm run attw"
   },
   "dependencies": {
-    "ws": "^8.22.0",
+    "ws": "^8.23.0",
     "yaml": "^2.9.1"
   },
   "devDependencies": {

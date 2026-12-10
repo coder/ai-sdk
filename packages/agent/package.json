@@ -58,7 +58,7 @@
   },
   "dependencies": {
     "@ai-sdk/provider": "4.0.35",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@ai-sdk/react": "4.0.163",
